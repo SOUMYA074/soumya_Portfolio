@@ -3,7 +3,7 @@
 Welcome to your personalized, AI-powered portfolio website! This guide will help you understand the structure, how to edit content, and how to maintain the site.
 
 ---
-
+- Portfolio preview: [Visit Now](https://soumya074.github.io/soumya_Portfolio/)
 ## 💻 Running Locally
 
 If you have downloaded this project to your local machine, follow these steps to run it:
